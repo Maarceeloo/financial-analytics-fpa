@@ -6,9 +6,9 @@ A synthetic food manufacturing case study combining financial planning, controll
 
 ## Video demonstration
 
-[![Watch the demonstration](images/01_menu_principal.png)](docs/VitaAlimentos_Demonstracao.mp4)
+![Power BI dashboard demonstration](docs/VitaAlimentos_Demonstracao.gif)
 
-[? Watch the dashboard demonstration (59 seconds, Portuguese captions)](docs/VitaAlimentos_Demonstracao.mp4)
+[Download full video (MP4)](docs/VitaAlimentos_Demonstracao.mp4)
 
 ## Key findings (Jan–Aug 2026)
 
