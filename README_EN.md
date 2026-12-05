@@ -4,6 +4,12 @@
 
 A synthetic food manufacturing case study combining financial planning, controlling, accounting and data analytics to diagnose budget variances and support management decisions.
 
+## Video demonstration
+
+[![Watch the demonstration](images/01_menu_principal.png)](docs/VitaAlimentos_Demonstracao.mp4)
+
+[? Watch the dashboard demonstration (59 seconds, Portuguese captions)](docs/VitaAlimentos_Demonstracao.mp4)
+
 ## Key findings (Jan–Aug 2026)
 
 | Metric | Actual | Budget |

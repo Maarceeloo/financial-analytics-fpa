@@ -4,6 +4,12 @@
 
 Estudo de caso de uma indústria fictícia de alimentos, integrando finanças, controladoria e análise de dados. O objetivo é diagnosticar desvios, avaliar rentabilidade e liquidez e apoiar decisões gerenciais.
 
+## Demonstra??o em v?deo
+
+[![Assistir ? demonstra??o](images/01_menu_principal.png)](docs/VitaAlimentos_Demonstracao.mp4)
+
+[? Assistir ao v?deo demonstrativo (59 segundos)](docs/VitaAlimentos_Demonstracao.mp4)
+
 ## Resultados — janeiro a agosto de 2026
 
 | Indicador | Realizado | Orçado |
