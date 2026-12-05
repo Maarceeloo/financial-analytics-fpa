@@ -17,7 +17,7 @@ Receita +4,11%, EBITDA −11,28%, margem −2,83 p.p. O CPV excede o orçamento 
 
 ## Dashboard Power BI
 
-Sete páginas: Menu Principal, Visão Executiva, Análise de DRE, Análise de Desempenho (PVM), Fluxo de Caixa, Forecast e Projeções, Recomendações Estratégicas. Cenários conservador, base e otimista; simulações de redução de CPV e recuperação de recebíveis. O arquivo PBIX está em `powerbi/`.
+Sete páginas: Menu Principal, Visão Executiva, Análise de DRE, Análise de Desempenho (PVM), Fluxo de Caixa, Forecast e Projeções, Recomendações Estratégicas. Cenários conservador, base e otimista; simulações de redução de CPV e recuperação de recebíveis. [Baixar o Power BI interativo (.pbix)](powerbi/VitaAlimentos_Financial_Analytics.pbix). Abra no Power BI Desktop; para explorar os dados importados, não é necessário atualizar a conexão. Para atualizar, configure seu próprio SQL Server e banco `Portfolio_FPA`.
 
 ## Arquitetura
 
@@ -47,6 +47,27 @@ Siga o [guia](GUIA_RAPIDO.md). Validação Python local e na revisão do pacote:
 - **SQL Server:** 16 tabelas, regras de integridade, consultas analíticas e verificações de conciliação.
 - **Power BI / DAX:** indicadores, cenários interativos e simulações de sensibilidade.
 - **Excel:** bases de referência e consolidação.
+
+## Diagnóstico e recomendações estratégicas
+
+Vender mais nem sempre significa ganhar mais. O crescimento da receita foi puxado por volume, com efeito preço praticamente nulo. Bebida Vegetal apresenta a menor margem EBITDA entre as três linhas. Em agosto, os recebíveis vencidos somam cerca de R$ 1,34 milhão; também há fornecedores vencidos. No cenário base, o déficit projetado de EBITDA anual é de aproximadamente R$ 244 mil frente ao orçamento.
+
+| Área | Ação recomendada |
+|---|---|
+| Compras e Produção | Revisar insumos, perdas e eficiência produtiva |
+| Comercial e Controladoria | Revisar preço e rentabilidade da Bebida Vegetal |
+| Financeiro | Intensificar cobrança e revisar política de crédito |
+| Tesouraria | Conciliar e renegociar títulos de fornecedores |
+| FP&A e Diretoria | Elaborar plano de recuperação do EBITDA |
+
+## Simulações de impacto financeiro
+
+| Cenário hipotético | Impacto potencial |
+|---|---|
+| Redução de 3% do CPV realizado (jan–ago) | Economia de R$ 146,86 mil; margem EBITDA de 16,31% para 18,22% |
+| Recuperação de 20% dos recebíveis vencidos em agosto | Entrada de R$ 267,48 mil; caixa de R$ 1,34 mi para R$ 1,61 mi |
+
+Simulações independentes, mantendo as demais variáveis constantes. Não representam ganhos realizados nem previsão garantida; a recuperação de recebíveis não aumenta o EBITDA.
 
 ## Galeria do dashboard
 
@@ -78,4 +99,3 @@ Siga o [guia](GUIA_RAPIDO.md). Validação Python local e na revisão do pacote:
 
 ![Recomendações Estratégicas](images/07_recomendacoes_estrategicas.png)
 
-O PBIX é preservado no pacote local e excluído do Git por precaução até revisão das origens e do modelo interno no Power BI Desktop. As sete telas estão disponíveis acima.

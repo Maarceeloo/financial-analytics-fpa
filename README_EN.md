@@ -19,6 +19,8 @@ Revenue exceeded budget by 4.11%, while EBITDA fell short by 11.28%. COGS exceed
 
 Seven Power BI pages: navigation menu, executive overview, management P&L, performance/PVM, cash flow and working capital, forecast, and strategic recommendations. Interactive scenarios and sensitivity analysis for COGS reduction and overdue receivables recovery.
 
+[Download the interactive Power BI report (.pbix)](powerbi/VitaAlimentos_Financial_Analytics.pbix). Open in Power BI Desktop; imported data can be explored without refreshing the connection. To refresh, configure your own SQL Server and `Portfolio_FPA` database.
+
 **Stack:** Excel/CSV → Python → SQL Server → Power BI/DAX.
 
 The repository includes raw synthetic data, versioned cash assumptions, derived datasets, Python validation and transactional loading scripts, SQL schema and analytical queries, Excel workbooks and the original Power BI report.
@@ -39,6 +41,27 @@ All figures are fictional. Synthetic price and volume data do not establish real
 - **SQL Server:** 16 tables, integrity rules, analytical queries and reconciliation checks.
 - **Power BI / DAX:** KPIs, interactive scenarios and sensitivity analysis.
 - **Excel:** reference and consolidated workbooks.
+
+## Financial diagnosis and strategic recommendations
+
+Higher sales do not necessarily mean higher profits. Revenue growth was volume-driven, with a negligible net price effect. Plant-based beverages have the lowest EBITDA margin among the three product lines. August overdue receivables amount to approximately BRL 1.34m, and supplier payments are also overdue. The base scenario projects an annual EBITDA shortfall of approximately BRL 244k against budget.
+
+| Responsible area | Recommended action |
+|---|---|
+| Procurement and Production | Review inputs, waste and production efficiency |
+| Sales and Controlling | Review plant-based beverage pricing and profitability |
+| Finance | Strengthen collections and review credit policy |
+| Treasury | Reconcile and renegotiate supplier balances |
+| FP&A and Executive Management | Develop an EBITDA recovery plan |
+
+## Financial sensitivity analysis
+
+| Hypothetical scenario | Potential impact |
+|---|---|
+| 3% reduction in actual Jan–Aug COGS | BRL 146.86k savings; EBITDA margin rises from 16.31% to 18.22% |
+| Recovery of 20% of August overdue receivables | BRL 267.48k cash inflow; cash rises from BRL 1.34m to 1.61m |
+
+Independent simulations holding other variables constant. These are not realized gains or guaranteed forecasts; receivables recovery does not increase EBITDA.
 
 ## Dashboard gallery
 
@@ -70,4 +93,3 @@ All figures are fictional. Synthetic price and volume data do not establish real
 
 ![Strategic recommendations](images/07_recomendacoes_estrategicas.png)
 
-The PBIX is retained in the local package and excluded from Git as a precaution until its data sources and internal model are reviewed in Power BI Desktop. All seven report pages are available above.
