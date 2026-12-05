@@ -1,0 +1,6 @@
+70 testes Python aprovados; zero falhas.
+16 tabelas reconhecidas no dry-run.
+7 CSVs derivados comparados com o pacote original: mesmos valores.
+SQL Server existente: 16 tabelas e principais totais conferidos localmente.
+Carga integral em banco vazio e refresh do PBIX: nao confirmados.
+Excel consolidado atualizado; originais preservados.

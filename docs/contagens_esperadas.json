@@ -1,0 +1,18 @@
+{
+  "Produtos": 3,
+  "DRE_Referencia_2026": 60,
+  "Faturas": 192,
+  "TitulosReceber": 192,
+  "Recebimentos": 138,
+  "Custos": 192,
+  "Despesas": 24,
+  "TitulosPagar": 192,
+  "Pagamentos": 126,
+  "PVM_Receita_Liquida": 8,
+  "Aging_Titulos": 384,
+  "Movimentos_Caixa_Modelados": 351,
+  "Fluxo_Caixa_Modelado": 8,
+  "Forecast_Contas": 252,
+  "Forecast_DRE": 36,
+  "Forecast_Caixa": 12
+}

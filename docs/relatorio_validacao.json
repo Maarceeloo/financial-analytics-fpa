@@ -1,0 +1,18 @@
+{
+  "historico_registros": 9,
+  "referencia_2026_registros": 60,
+  "orcado_2026": 36,
+  "realizado_2026": 24,
+  "faturas": 192,
+  "titulos_receber": 192,
+  "recebimentos": 138,
+  "custos": 192,
+  "despesas": 24,
+  "erros_injetados_staging": 3,
+  "conciliacao_faturas_dre": "PASS",
+  "conciliacao_custos_dre": "PASS",
+  "conciliacao_despesas_dre": "PASS",
+  "unicidade_faturas_oficiais": "PASS",
+  "limite_dados": "Volumes/precos reconstruidos sinteticamente; price-volume-mix nao comprova causas reais.",
+  "caixa": "Dados de titulos e pagamentos sinteticos, sem saldos bancarios de abertura; fluxo de caixa contabilmente completo nao validado."
+}

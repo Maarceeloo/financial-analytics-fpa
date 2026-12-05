@@ -1,0 +1,34 @@
+{
+  "name": "VitaAlimentos | Executivo v2",
+  "dataColors": [
+    "#132B43",
+    "#527D9F",
+    "#91A9BF",
+    "#15803D",
+    "#DC2626",
+    "#C6A66B",
+    "#64748B",
+    "#B8C8D8"
+  ],
+  "good": "#15803D",
+  "neutral": "#64748B",
+  "bad": "#DC2626",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#132B43"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#132B43"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#64748B"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#64748B"
+    }
+  }
+}

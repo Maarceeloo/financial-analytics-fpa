@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.bak
+
+# Publicacao: revisar modelo e origem local antes de versionar
+*.pbix

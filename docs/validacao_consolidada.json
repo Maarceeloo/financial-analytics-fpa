@@ -1,0 +1,321 @@
+{
+  "status": "APROVADO_CALCULOS_PYTHON_COM_RESSALVAS_EXTERNAS",
+  "testes": [
+    {
+      "teste": "PVM fecha mes 1",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "PVM fecha mes 2",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "PVM fecha mes 3",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "PVM fecha mes 4",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "PVM fecha mes 5",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "PVM fecha mes 6",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "PVM fecha mes 7",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "PVM fecha mes 8",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "aging receber fecha",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "aging pagar fecha",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast caixa cobertura Conservador",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast caixa Conservador 2026-09",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast caixa Conservador 2026-10",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast caixa Conservador 2026-11",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast caixa Conservador 2026-12",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast caixa cobertura Base",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast caixa Base 2026-09",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast caixa Base 2026-10",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast caixa Base 2026-11",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast caixa Base 2026-12",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast caixa cobertura Otimista",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast caixa Otimista 2026-09",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast caixa Otimista 2026-10",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast caixa Otimista 2026-11",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast caixa Otimista 2026-12",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 9-1-Conservador",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 9-1-Base",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 9-1-Otimista",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 9-2-Conservador",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 9-2-Base",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 9-2-Otimista",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 9-3-Conservador",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 9-3-Base",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 9-3-Otimista",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 10-1-Conservador",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 10-1-Base",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 10-1-Otimista",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 10-2-Conservador",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 10-2-Base",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 10-2-Otimista",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 10-3-Conservador",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 10-3-Base",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 10-3-Otimista",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 11-1-Conservador",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 11-1-Base",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 11-1-Otimista",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 11-2-Conservador",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 11-2-Base",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 11-2-Otimista",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 11-3-Conservador",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 11-3-Base",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 11-3-Otimista",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 12-1-Conservador",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 12-1-Base",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 12-1-Otimista",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 12-2-Conservador",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 12-2-Base",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 12-2-Otimista",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 12-3-Conservador",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 12-3-Base",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 12-3-Otimista",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "chaves pvm_receita_liquida",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "chaves aging_titulos",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "chaves movimentos_caixa_modelados",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "movimentos datas validas",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast 4x3x3x7",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "forecast dre 4x3x3",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "DRE EBITDA de origem",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "DRE lucro de origem",
+      "resultado": "APROVADO"
+    },
+    {
+      "teste": "fontes historicas preservadas",
+      "resultado": "APROVADO"
+    }
+  ],
+  "aprovados": 70,
+  "falhas": [],
+  "arquivos_fonte_sha256": {
+    "faturas_staging_erros.csv": "e7f13c9f16b10694a0a91c52d29daff885fe3fe7008bb4f556f5e7d434a30605",
+    "despesas_realizado.csv": "7638813a5ae15361b8589cbfa21f2c9ec835aaa678428d2de4d7531ac664a3b1",
+    "titulos_pagar.csv": "1d9bd08467f3c233012b54459c854cb790db4e319b11f1fc81caab329462e236",
+    "fonte_original_2026.csv": "af4e98a61d68da44ead19371c93c878350ce0bec7d31e996f586ebe9181b4766",
+    "faturas_realizado.csv": "85f1c2a971e5c91db29c7e9b9f04de4964514d71f1f68ad4ea6db194c5b75c5b",
+    "titulos_receber.csv": "615f5f6f233b8cdc4eafa0643d8e347306e3032eda5fa2e100821f09498ce5f1",
+    "produtos.csv": "5ed43793bc5ea77790a6b4f472f56c8afa91e111e4934a2c07e8aa575465f75c",
+    "dre_referencia_2026.csv": "9da3bf51a7655c00d30ba25fc3bed3ac2f50db6c0749e7eafafc3fe85af5b58e",
+    "direcionadores_2026.csv": "3aa01a87065e97ffe7181c413d71c7b8ad95a73f2943b5a1c1b7bf96742516d0",
+    "dre_historica.csv": "b12f1eda50baa5fdbdf9890c724e5cbe9e29a8e50b338d881b0e65896e9f3bb9",
+    "recebimentos.csv": "e89679529ed256d094a070a25377f3813cf543bb1fdf2d225d522f7c8c568abc",
+    "fonte_original_historica.csv": "b12f1eda50baa5fdbdf9890c724e5cbe9e29a8e50b338d881b0e65896e9f3bb9",
+    "pagamentos.csv": "d1da1efa736bfa9e00f6cbd6794fbc8b2572f956148be282f2bdb84738b79c57",
+    "custos_realizado.csv": "2d30fb961d8643cee7bb9fb4a02c97089eb24665b17dda658dd5128d70b05cfe"
+  },
+  "premissas": {
+    "data_corte": "2026-08-31",
+    "saldo_inicial_caixa": "1200000.00 ficticio",
+    "caixa": "Movimentos e forecast de caixa preservados como premissas versionadas; sem formula original integral do forecast de caixa",
+    "forecast": "budget * ratio jan-ago capped 80%-120% * scenario",
+    "cenario_receita_e_cpv": {
+      "Conservador": "0.95",
+      "Base": "1",
+      "Otimista": "1.05"
+    }
+  },
+  "limitacoes": [
+    "Nao ha extratos bancarios para conciliar caixa real",
+    "PVM usa volumes e precos sinteticos e nao demonstra causalidade real",
+    "Nao executado no SQL Server nesta maquina",
+    "Modelo Excel historico nao teve as 283 formulas recalculadas individualmente",
+    "Nao ha contas a pagar detalhadas de despesas e tributos no sistema original; pagamentos modelados apenas para simulacao"
+  ]
+}

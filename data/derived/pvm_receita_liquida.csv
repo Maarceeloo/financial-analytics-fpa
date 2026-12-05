@@ -1,0 +1,9 @@
+﻿ano,mes,receita_liquida_orcada,receita_liquida_realizada,efeito_volume,efeito_mix,efeito_preco_liquido,desvio_total,metodo
+2026,1,890427,927035,32792.20,3807.81,7.99,36608,sequencial volume-mix-preco; preco liquido inclui efeito deducoes; direcionadores sinteticos
+2026,2,890427,927035,32796.81,3804.16,7.03,36608,sequencial volume-mix-preco; preco liquido inclui efeito deducoes; direcionadores sinteticos
+2026,3,937292,975826,34565.79,4002.39,-34.18,38534,sequencial volume-mix-preco; preco liquido inclui efeito deducoes; direcionadores sinteticos
+2026,4,937292,975826,34543.22,3999.51,-8.73,38534,sequencial volume-mix-preco; preco liquido inclui efeito deducoes; direcionadores sinteticos
+2026,5,937292,975826,34516.73,4009.97,7.30,38534,sequencial volume-mix-preco; preco liquido inclui efeito deducoes; direcionadores sinteticos
+2026,6,937292,975826,34555.45,4004.42,-25.87,38534,sequencial volume-mix-preco; preco liquido inclui efeito deducoes; direcionadores sinteticos
+2026,7,937292,975826,34522.60,3999.61,11.79,38534,sequencial volume-mix-preco; preco liquido inclui efeito deducoes; direcionadores sinteticos
+2026,8,937292,975826,34520.09,3994.98,18.93,38534,sequencial volume-mix-preco; preco liquido inclui efeito deducoes; direcionadores sinteticos
